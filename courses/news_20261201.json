@@ -1,0 +1,34 @@
+{
+  "id": "news_20261201",
+  "title": "时事：12月01日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-01 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "translation": "以色列极端分子纵火焚烧约旦河西岸教堂，引发强烈愤慨",
+      "audio": "audio/news_20261201_00.mp3"
+    },
+    {
+      "text": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+      "translation": "朝鲜金正恩对北京进行国事访问期间与习近平会面",
+      "audio": "audio/news_20261201_01.mp3"
+    },
+    {
+      "text": "French mother sentenced to 16 years for role as IS propagandist",
+      "translation": "法国母亲因担任IS宣传员被判处16年监禁",
+      "audio": "audio/news_20261201_02.mp3"
+    },
+    {
+      "text": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "translation": "洛杉矶严阵以待“危及生命”的风暴和山洪",
+      "audio": "audio/news_20261201_03.mp3"
+    },
+    {
+      "text": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "translation": "英伟达黄仁勋因涉嫌中国间谍问题面临国会国家安全质询",
+      "audio": "audio/news_20261201_04.mp3"
+    }
+  ]
+}
