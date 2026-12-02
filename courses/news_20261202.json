@@ -1,0 +1,34 @@
+{
+  "id": "news_20261202",
+  "title": "时事：12月02日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-02 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Rubio warns Ukraine war risks spreading into other countries",
+      "translation": "鲁比奥警告乌克兰战争有蔓延至其他国家的风险",
+      "audio": "audio/news_20261202_00.mp3"
+    },
+    {
+      "text": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+      "translation": "乌克兰称俄罗斯无人机袭击致八人死亡，德国驻基辅大使馆受损",
+      "audio": "audio/news_20261202_01.mp3"
+    },
+    {
+      "text": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "translation": "南非警方在开普敦发现122具遗体后调查殡仪馆欺诈案",
+      "audio": "audio/news_20261202_02.mp3"
+    },
+    {
+      "text": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "translation": "美国考虑制定新北极战略，将推动盟友加大安全支出",
+      "audio": "audio/news_20261202_03.mp3"
+    },
+    {
+      "text": "North Korea and China pledged closer ties in Kim's first state visit",
+      "translation": "金正恩首次国事访问期间，朝鲜与中国承诺加强双边关系",
+      "audio": "audio/news_20261202_04.mp3"
+    }
+  ]
+}
