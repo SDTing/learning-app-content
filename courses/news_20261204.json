@@ -1,0 +1,34 @@
+{
+  "id": "news_20261204",
+  "title": "时事：12月04日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-04 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "translation": "官员称俄罗斯核中心发生严重事件，五人死亡",
+      "audio": "audio/news_20261204_00.mp3"
+    },
+    {
+      "text": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "translation": "黄仁勋在参议院听证会上承认AI芯片被走私进入中国，场面颇为难堪",
+      "audio": "audio/news_20261204_01.mp3"
+    },
+    {
+      "text": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "translation": "香港网红蔡天凤前夫及公婆被判谋杀罪成",
+      "audio": "audio/news_20261204_02.mp3"
+    },
+    {
+      "text": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+      "translation": "BBC负责人警告称，在BBC资金争议中，英国媒体面临“真正危险”",
+      "audio": "audio/news_20261204_03.mp3"
+    },
+    {
+      "text": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "translation": "流亡反对派领袖埃德蒙多·冈萨雷斯返回委内瑞拉",
+      "audio": "audio/news_20261204_04.mp3"
+    }
+  ]
+}
