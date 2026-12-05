@@ -1,0 +1,34 @@
+{
+  "id": "news_20261205",
+  "title": "时事：12月05日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-05 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Five killed in explosion at Russian nuclear centre, officials say",
+      "translation": "官员称俄罗斯核中心发生爆炸，五人死亡",
+      "audio": "audio/news_20261205_00.mp3"
+    },
+    {
+      "text": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "translation": "英伟达CEO在国会遭严厉质询次日，特朗普为黄仁勋辩护",
+      "audio": "audio/news_20261205_01.mp3"
+    },
+    {
+      "text": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "translation": "前特朗普顾问约翰·博尔顿因不当处理机密材料入狱",
+      "audio": "audio/news_20261205_02.mp3"
+    },
+    {
+      "text": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "translation": "她为前夫及其家人花费数百万，却遭他们残忍杀害",
+      "audio": "audio/news_20261205_03.mp3"
+    },
+    {
+      "text": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "translation": "英国和法国称俄罗斯关于伯纳姆-马克龙通话的说法是“新低点”",
+      "audio": "audio/news_20261205_04.mp3"
+    }
+  ]
+}
