@@ -1,0 +1,34 @@
+{
+  "id": "news_20261206",
+  "title": "时事：12月06日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-06 双语时事新闻",
+  "sentences": [
+    {
+      "text": "US military executes Fort Hood attacker by firing squad",
+      "translation": "美军以枪决方式处决胡德堡袭击者",
+      "audio": "audio/news_20261206_00.mp3"
+    },
+    {
+      "text": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "translation": "巴基斯坦矿场遭武装分子袭击致八人死亡，其中包括三名外国人",
+      "audio": "audio/news_20261206_01.mp3"
+    },
+    {
+      "text": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "translation": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁？",
+      "audio": "audio/news_20261206_02.mp3"
+    },
+    {
+      "text": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "translation": "路易吉·曼吉奥内的律师请求最高判处25年监禁",
+      "audio": "audio/news_20261206_03.mp3"
+    },
+    {
+      "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "translation": "美国战斗机在霍尔木兹海峡被击落后飞行员获救",
+      "audio": "audio/news_20261206_04.mp3"
+    }
+  ]
+}
