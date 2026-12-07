@@ -1,0 +1,34 @@
+{
+  "id": "news_20261207",
+  "title": "时事：12月07日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-07 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Eisenkot says he's ready to form Israeli government",
+      "translation": "艾森科特表示已准备好组建以色列政府",
+      "audio": "audio/news_20261207_00.mp3"
+    },
+    {
+      "text": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "translation": "美军称在霍尔木兹附近被击落的战机系“友军误击”事件",
+      "audio": "audio/news_20261207_01.mp3"
+    },
+    {
+      "text": "One year on from Bondi Beach shooting, Australia remembers",
+      "translation": "邦迪海滩枪击案一周年，澳大利亚举行纪念活动",
+      "audio": "audio/news_20261207_02.mp3"
+    },
+    {
+      "text": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "translation": "华尔街每日23小时新交易时段在亚洲启动",
+      "audio": "audio/news_20261207_03.mp3"
+    },
+    {
+      "text": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "translation": "纽约民众游行悼念在地铁袭击中遇害的移民厨师",
+      "audio": "audio/news_20261207_04.mp3"
+    }
+  ]
+}
