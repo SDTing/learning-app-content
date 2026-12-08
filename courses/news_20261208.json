@@ -1,0 +1,34 @@
+{
+  "id": "news_20261208",
+  "title": "时事：12月08日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-08 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Germany facing watershed as far-right AfD nears real power for first time",
+      "translation": "德国面临转折点，极右翼选择党首次接近真正掌权",
+      "audio": "audio/news_20261208_00.mp3"
+    },
+    {
+      "text": "Two years after Assad, optimism gives way to realism in Syria",
+      "translation": "阿萨德下台两年后，叙利亚的乐观情绪让位于现实主义",
+      "audio": "audio/news_20261208_01.mp3"
+    },
+    {
+      "text": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "translation": "五角大楼准备在美国政府停摆时从欧洲撤军并停止对乌援助",
+      "audio": "audio/news_20261208_02.mp3"
+    },
+    {
+      "text": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "translation": "“不太妙”——英伟达首席律师详述得知黄仁勋与涉嫌间谍有染的经过",
+      "audio": "audio/news_20261208_03.mp3"
+    },
+    {
+      "text": "North Koreans told to use app to donate for warships",
+      "translation": "朝鲜民众被要求使用应用程序为军舰捐款",
+      "audio": "audio/news_20261208_04.mp3"
+    }
+  ]
+}
