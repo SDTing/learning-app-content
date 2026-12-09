@@ -1,0 +1,34 @@
+{
+  "id": "news_20261209",
+  "title": "时事：12月09日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-09 双语时事新闻",
+  "sentences": [
+    {
+      "text": "World on borrowed time with AI safety, Microsoft warns",
+      "translation": "微软警告：人工智能安全问题上世界已时日无多",
+      "audio": "audio/news_20261209_00.mp3"
+    },
+    {
+      "text": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "translation": "护士、救援人员和一名图书管理员：追踪乌克兰俄罗斯袭击中数十名遇难者",
+      "audio": "audio/news_20261209_01.mp3"
+    },
+    {
+      "text": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "translation": "沙特官员称胡塞武装发射物击中利雅得摩天大楼，至少13人受伤",
+      "audio": "audio/news_20261209_02.mp3"
+    },
+    {
+      "text": "Far right takes power in German state for first time since World War Two",
+      "translation": "极右翼政党二战后首次在德国州级层面掌权",
+      "audio": "audio/news_20261209_03.mp3"
+    },
+    {
+      "text": "Iran in public shutdown over flu outbreak and gas shortages",
+      "translation": "伊朗因流感暴发和天然气短缺实施公共停摆",
+      "audio": "audio/news_20261209_04.mp3"
+    }
+  ]
+}
