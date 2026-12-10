@@ -1,0 +1,34 @@
+{
+  "id": "news_20261210",
+  "title": "时事：12月10日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-10 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "translation": "以色列议会预计将批准新政府，艾森科特将接替内塔尼亚胡出任总理",
+      "audio": "audio/news_20261210_00.mp3"
+    },
+    {
+      "text": "Why this super El Niño is raising new questions about our changing climate",
+      "translation": "为何这次超级厄尔尼诺现象引发了关于气候变化的 new 疑问",
+      "audio": "audio/news_20261210_01.mp3"
+    },
+    {
+      "text": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "translation": "美国证实FBI局长卡什·帕特尔突访俄罗斯",
+      "audio": "audio/news_20261210_02.mp3"
+    },
+    {
+      "text": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "translation": "“现实版楚门的世界”当事人称电视骗局让他愤怒又难堪",
+      "audio": "audio/news_20261210_03.mp3"
+    },
+    {
+      "text": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "translation": "英伟达将黄仁勋薪资降至1美元，并警告称在中国间谍丑闻后可能面临罚款",
+      "audio": "audio/news_20261210_04.mp3"
+    }
+  ]
+}
