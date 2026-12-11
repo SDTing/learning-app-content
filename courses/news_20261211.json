@@ -1,0 +1,34 @@
+{
+  "id": "news_20261211",
+  "title": "时事：12月11日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-11 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+      "translation": "汽车炸弹袭击基辅市中心，造成四人死亡，疑似为针对性攻击",
+      "audio": "audio/news_20261211_00.mp3"
+    },
+    {
+      "text": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "translation": "特朗普祝贺以色列新总理艾森科特，内塔尼亚胡誓言继续战斗",
+      "audio": "audio/news_20261211_01.mp3"
+    },
+    {
+      "text": "Eritreans flee to the mountains as military call-up intensifies",
+      "translation": "厄立特里亚征兵加剧，民众逃往山区",
+      "audio": "audio/news_20261211_02.mp3"
+    },
+    {
+      "text": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "translation": "气旋袭击马尔代夫，此前已在斯里兰卡引发洪灾",
+      "audio": "audio/news_20261211_03.mp3"
+    },
+    {
+      "text": "Internet-famous monkey Punch dies aged one",
+      "translation": "网络走红猴子“Punch”去世，年仅一岁",
+      "audio": "audio/news_20261211_04.mp3"
+    }
+  ]
+}
