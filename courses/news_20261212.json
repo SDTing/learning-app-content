@@ -1,0 +1,34 @@
+{
+  "id": "news_20261212",
+  "title": "时事：12月12日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-12 双语时事新闻",
+  "sentences": [
+    {
+      "text": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "translation": "“这是一场灾难”：爆炸撕裂塞尔维亚炸药厂的瞬间",
+      "audio": "audio/news_20261212_00.mp3"
+    },
+    {
+      "text": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "translation": "密尔沃基清真寺发生“针对穆斯林社区的袭击”，一人丧生",
+      "audio": "audio/news_20261212_01.mp3"
+    },
+    {
+      "text": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "translation": "加沙医生救下从遭以色列空袭丧生母亲腹中取出的婴儿",
+      "audio": "audio/news_20261212_02.mp3"
+    },
+    {
+      "text": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "translation": "瑞安航空和Jet2航空遭数据泄露，57.5万名乘客受影响",
+      "audio": "audio/news_20261212_03.mp3"
+    },
+    {
+      "text": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "translation": "Gotye因《Somebody That I Used To Know》采样问题起诉Doechii",
+      "audio": "audio/news_20261212_04.mp3"
+    }
+  ]
+}
