@@ -1,0 +1,34 @@
+{
+  "id": "news_20261213",
+  "title": "时事：12月13日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-13 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "translation": "志愿者为塞尔维亚爆炸事件的流离失所者提供床垫和食物",
+      "audio": "audio/news_20261213_00.mp3"
+    },
+    {
+      "text": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "translation": "塞尔维亚爆炸幸存者讲述：在尖叫声和震动房屋的爆炸声中醒来",
+      "audio": "audio/news_20261213_01.mp3"
+    },
+    {
+      "text": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "translation": "遇害厨师梁杰蔡的家属呼吁团结，全美多地举行集会纪念他",
+      "audio": "audio/news_20261213_02.mp3"
+    },
+    {
+      "text": "500 applications and no luck: A top student's battle to find a job in China",
+      "translation": "500份申请无一成功：一名优秀学生在中国求职的艰难历程",
+      "audio": "audio/news_20261213_03.mp3"
+    },
+    {
+      "text": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "translation": "“我的世界崩塌了”——被美国遣送至中非共和国的古巴移民",
+      "audio": "audio/news_20261213_04.mp3"
+    }
+  ]
+}
