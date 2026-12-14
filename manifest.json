@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "courses": [
     {
       "id": "news_ai",
@@ -24,6 +24,14 @@
       "level": "B1",
       "description": "旅行中的见闻与文化",
       "file": "courses/news_travel.json"
+    },
+    {
+      "id": "news_20261214",
+      "title": "时事：12月14日",
+      "language": "en",
+      "level": "B1",
+      "description": "2026-12-14 双语时事新闻",
+      "file": "courses/news_20261214.json"
     },
     {
       "id": "news_20261213",
@@ -80,14 +88,6 @@
       "level": "B1",
       "description": "2026-12-07 双语时事新闻",
       "file": "courses/news_20261207.json"
-    },
-    {
-      "id": "news_20261206",
-      "title": "时事：12月06日",
-      "language": "en",
-      "level": "B1",
-      "description": "2026-12-06 双语时事新闻",
-      "file": "courses/news_20261206.json"
     }
   ]
 }

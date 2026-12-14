@@ -1,0 +1,34 @@
+{
+  "id": "news_20261214",
+  "title": "时事：12月14日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-14 双语时事新闻",
+  "sentences": [
+    {
+      "text": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "translation": "中国地震致61人遇难，救援人员在严寒中搜寻幸存者",
+      "audio": "audio/news_20261214_00.mp3"
+    },
+    {
+      "text": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "translation": "以色列新内阁批准对2023年10月7日袭击事件展开调查",
+      "audio": "audio/news_20261214_01.mp3"
+    },
+    {
+      "text": "Burnham says he will call out Putin if he joins G20 via video",
+      "translation": "伯纳姆表示，若普京通过视频参加G20峰会，他将当面质问普京",
+      "audio": "audio/news_20261214_02.mp3"
+    },
+    {
+      "text": "Race to find survivors as dozens feared trapped in India coal mine",
+      "translation": "印度煤矿数十人恐被困，救援人员争分夺秒搜寻幸存者",
+      "audio": "audio/news_20261214_03.mp3"
+    },
+    {
+      "text": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "translation": "报告称尼日利亚是全球第二致命的冲突国家，仅次于乌克兰",
+      "audio": "audio/news_20261214_04.mp3"
+    }
+  ]
+}
