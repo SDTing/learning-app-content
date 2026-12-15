@@ -1,0 +1,34 @@
+{
+  "id": "news_20261215",
+  "title": "时事：12月15日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-15 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "translation": "普京在G20发表讲话后，特朗普称结束乌克兰战争“一个巴掌拍不响”",
+      "audio": "audio/news_20261215_00.mp3"
+    },
+    {
+      "text": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "translation": "特朗普与习近平今年第四次会晤，事关哪些利害？",
+      "audio": "audio/news_20261215_01.mp3"
+    },
+    {
+      "text": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "translation": "俄乌启动战争以来最大规模换俘",
+      "audio": "audio/news_20261215_02.mp3"
+    },
+    {
+      "text": "Oklahoma town reels after police force quits following violent traffic stop",
+      "translation": "俄克拉何马州一城镇在警方因暴力交通拦截事件集体辞职后陷入震动",
+      "audio": "audio/news_20261215_03.mp3"
+    },
+    {
+      "text": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "translation": "德国选择党州长计划设立办公室，组织来自德国东部州的“移民遣返”",
+      "audio": "audio/news_20261215_04.mp3"
+    }
+  ]
+}
