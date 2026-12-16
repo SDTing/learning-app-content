@@ -1,0 +1,34 @@
+{
+  "id": "news_20261216",
+  "title": "时事：12月16日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-16 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "translation": "特朗普结束G20峰会，称普京想要达成协议，但泽连斯基不想",
+      "audio": "audio/news_20261216_00.mp3"
+    },
+    {
+      "text": "G20 exposes rifts between Trump and allies on Russia",
+      "translation": "G20峰会在俄罗斯问题上暴露特朗普与盟友之间的分歧",
+      "audio": "audio/news_20261216_01.mp3"
+    },
+    {
+      "text": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "translation": "俄乌开始战争以来最大规模的换俘行动",
+      "audio": "audio/news_20261216_02.mp3"
+    },
+    {
+      "text": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "translation": "Anthropic称人类无法再跟上AI步伐的临界点已经到来",
+      "audio": "audio/news_20261216_03.mp3"
+    },
+    {
+      "text": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "translation": "德国选择党州长计划设立办公室，组织来自德国东部州的“再移民”",
+      "audio": "audio/news_20261216_04.mp3"
+    }
+  ]
+}
