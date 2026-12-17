@@ -1,0 +1,34 @@
+{
+  "id": "news_20261217",
+  "title": "时事：12月17日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-17 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "translation": "联合国机构称四名联合国维和人员在叙利亚南部遭以色列炮击身亡",
+      "audio": "audio/news_20261217_00.mp3"
+    },
+    {
+      "text": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "translation": "美国特使库什纳和威特科夫出席最大规模乌俄换囚行动",
+      "audio": "audio/news_20261217_01.mp3"
+    },
+    {
+      "text": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "translation": "包含1999年通话的新文件显示布莱尔曾积极与普京建立关系",
+      "audio": "audio/news_20261217_02.mp3"
+    },
+    {
+      "text": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "translation": "美国最高法院将复审E·简·卡罗尔对特朗普的判决",
+      "audio": "audio/news_20261217_03.mp3"
+    },
+    {
+      "text": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "translation": "法国国民联盟因计划参加奥斯维辛幸存者致敬活动而受到批评",
+      "audio": "audio/news_20261217_04.mp3"
+    }
+  ]
+}
