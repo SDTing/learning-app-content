@@ -1,0 +1,34 @@
+{
+  "id": "news_20261218",
+  "title": "时事：12月18日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-18 双语时事新闻",
+  "sentences": [
+    {
+      "text": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "translation": "美国国会推翻特朗普否决，爱泼斯坦文件新法案正式成为法律",
+      "audio": "audio/news_20261218_00.mp3"
+    },
+    {
+      "text": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "translation": "和平委员会与开罗签署协议，将在埃及培训加沙新警察部队",
+      "audio": "audio/news_20261218_01.mp3"
+    },
+    {
+      "text": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "translation": "美国商务部长在激烈听证会上否认应对英伟达芯片流入中国负责",
+      "audio": "audio/news_20261218_02.mp3"
+    },
+    {
+      "text": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "translation": "“网络安全的混乱阶段已经到来”——一款AI工具如何为黑客攻击推波助澜",
+      "audio": "audio/news_20261218_03.mp3"
+    },
+    {
+      "text": "Five countries first to receive cash from UN loss and damage climate fund",
+      "translation": "五个国家率先从联合国气候变化损失与损害基金获得资金",
+      "audio": "audio/news_20261218_04.mp3"
+    }
+  ]
+}
