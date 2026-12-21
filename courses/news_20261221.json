@@ -1,0 +1,34 @@
+{
+  "id": "news_20261221",
+  "title": "时事：12月21日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-21 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "translation": "数万名真主党支持者在贝鲁特市中心举行大规模抗议",
+      "audio": "audio/news_20261221_00.mp3"
+    },
+    {
+      "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "translation": "乌克兰称普京的克里米亚大桥再遭袭击，铁路交通中断",
+      "audio": "audio/news_20261221_01.mp3"
+    },
+    {
+      "text": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "translation": "以色列总理艾森科特称抗议演变为暴力后政府“不会屈服”",
+      "audio": "audio/news_20261221_02.mp3"
+    },
+    {
+      "text": "Serbia seeks international help to investigate factory explosion",
+      "translation": "塞尔维亚寻求国际援助调查工厂爆炸事件",
+      "audio": "audio/news_20261221_03.mp3"
+    },
+    {
+      "text": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "translation": "马尔代夫称掌握文件证明对查戈斯群岛的历史性主权主张",
+      "audio": "audio/news_20261221_04.mp3"
+    }
+  ]
+}
