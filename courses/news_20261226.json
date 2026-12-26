@@ -1,0 +1,34 @@
+{
+  "id": "news_20261226",
+  "title": "时事：12月26日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-26 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "translation": "圣诞停火到期后，俄罗斯对基辅发动导弹袭击",
+      "audio": "audio/news_20261226_00.mp3"
+    },
+    {
+      "text": "China warns of global economic chaos over US chip law",
+      "translation": "中国警告美国芯片法案将引发全球经济混乱",
+      "audio": "audio/news_20261226_01.mp3"
+    },
+    {
+      "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "translation": "美国风暴致数千人断电，圣诞节当天出行受阻",
+      "audio": "audio/news_20261226_02.mp3"
+    },
+    {
+      "text": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "translation": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷",
+      "audio": "audio/news_20261226_03.mp3"
+    },
+    {
+      "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "translation": "南非网红斯巴赫莱·姆皮萨内（33岁）在约翰内斯堡被发现身亡",
+      "audio": "audio/news_20261226_04.mp3"
+    }
+  ]
+}
