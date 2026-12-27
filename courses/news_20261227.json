@@ -1,0 +1,34 @@
+{
+  "id": "news_20261227",
+  "title": "时事：12月27日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-27 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "translation": "以色列称真主党最高军事指挥官在空袭中成为目标",
+      "audio": "audio/news_20261227_00.mp3"
+    },
+    {
+      "text": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "translation": "支持内塔尼亚胡的抗议者与以色列警方发生冲突，多人受伤",
+      "audio": "audio/news_20261227_01.mp3"
+    },
+    {
+      "text": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "translation": "泽连斯基警告下一轮停火前俄可能发动“大规模”袭击",
+      "audio": "audio/news_20261227_02.mp3"
+    },
+    {
+      "text": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "translation": "芬兰指控俄罗斯再次侵犯领空，数日前刚击落疑似导弹",
+      "audio": "audio/news_20261227_03.mp3"
+    },
+    {
+      "text": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "translation": "巴勒斯坦官员向BBC透露，土耳其因担心以色列暗杀而保护哈马斯领导人",
+      "audio": "audio/news_20261227_04.mp3"
+    }
+  ]
+}
