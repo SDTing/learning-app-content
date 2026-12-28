@@ -1,0 +1,34 @@
+{
+  "id": "news_20261228",
+  "title": "时事：12月28日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-28 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "translation": "特朗普表示不会签署严格限制人工智能芯片出口的法案",
+      "audio": "audio/news_20261228_00.mp3"
+    },
+    {
+      "text": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "translation": "新加坡成为首个就英伟达芯片丑闻起诉Megaspeed的国家",
+      "audio": "audio/news_20261228_01.mp3"
+    },
+    {
+      "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "translation": "泽连斯基称赞仅使用乌克兰弹道导弹和巡航导弹对俄发动打击",
+      "audio": "audio/news_20261228_02.mp3"
+    },
+    {
+      "text": "Serbia's student-led movement declares victory in presidential election",
+      "translation": "塞尔维亚学生主导的运动宣布在总统选举中获胜",
+      "audio": "audio/news_20261228_03.mp3"
+    },
+    {
+      "text": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "translation": "喀麦隆Tiakola演唱会踩踏事故致21人死亡，组织者被拘留",
+      "audio": "audio/news_20261228_04.mp3"
+    }
+  ]
+}
