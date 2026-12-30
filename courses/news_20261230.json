@@ -1,0 +1,34 @@
+{
+  "id": "news_20261230",
+  "title": "时事：12月30日",
+  "language": "en",
+  "level": "B1",
+  "description": "2026-12-30 双语时事新闻",
+  "sentences": [
+    {
+      "text": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "translation": "联合国紧急会议上中俄强烈批评后，美国为袭击古巴辩护",
+      "audio": "audio/news_20261230_00.mp3"
+    },
+    {
+      "text": "Cuba backlash puts distance between US and European allies",
+      "translation": "古巴问题引发的反弹使美国与欧洲盟友产生距离",
+      "audio": "audio/news_20261230_01.mp3"
+    },
+    {
+      "text": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "translation": "古巴民众讲述对美国打击后可能局势的焦虑与恐惧",
+      "audio": "audio/news_20261230_02.mp3"
+    },
+    {
+      "text": "Google says cutting-edge AI code stolen in Christmas hack",
+      "translation": "谷歌称尖端人工智能代码在圣诞黑客事件中被盗",
+      "audio": "audio/news_20261230_03.mp3"
+    },
+    {
+      "text": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "translation": "收养权倡导者菲洛梅娜·李去世，享年93岁",
+      "audio": "audio/news_20261230_04.mp3"
+    }
+  ]
+}
