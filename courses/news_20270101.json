@@ -1,0 +1,34 @@
+{
+  "id": "news_20270101",
+  "title": "时事：01月01日",
+  "language": "en",
+  "level": "B1",
+  "description": "2027-01-01 双语时事新闻",
+  "sentences": [
+    {
+      "text": "At least 60 dead after avalanche buries Kashmir village",
+      "translation": "雪崩掩埋克什米尔村庄，至少60人死亡",
+      "audio": "audio/news_20270101_00.mp3"
+    },
+    {
+      "text": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "translation": "特朗普提高对加拿大汽车关税，贸易战升级",
+      "audio": "audio/news_20270101_01.mp3"
+    },
+    {
+      "text": "'The toughest year for Cubans' - BBC reports from Havana",
+      "translation": "“古巴人最艰难的一年”——BBC从哈瓦那报道",
+      "audio": "audio/news_20270101_02.mp3"
+    },
+    {
+      "text": "Trump says US working to get stranded Americans out of Cuba",
+      "translation": "特朗普称美国正设法接回滞留古巴的美国人",
+      "audio": "audio/news_20270101_03.mp3"
+    },
+    {
+      "text": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "translation": "龙卷风袭击洛杉矶，强风暴打乱加州新年庆祝活动",
+      "audio": "audio/news_20270101_04.mp3"
+    }
+  ]
+}
