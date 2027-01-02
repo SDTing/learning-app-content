@@ -1,0 +1,34 @@
+{
+  "id": "news_20270102",
+  "title": "时事：01月02日",
+  "language": "en",
+  "level": "B1",
+  "description": "2027-01-02 双语时事新闻",
+  "sentences": [
+    {
+      "text": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "translation": "克什米尔村民告诉BBC，他们连续数日挖掘寻找雪崩幸存者",
+      "audio": "audio/news_20270102_00.mp3"
+    },
+    {
+      "text": "Inside Havana shipyard targeted by US strikes",
+      "translation": "探访遭美国打击的古巴哈瓦那造船厂",
+      "audio": "audio/news_20270102_01.mp3"
+    },
+    {
+      "text": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "translation": "古巴称美国打击行动中针对的无人机用于“防御”目的",
+      "audio": "audio/news_20270102_02.mp3"
+    },
+    {
+      "text": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "translation": "医护人员和目击者称以色列袭击在加沙造成20名巴勒斯坦人死亡",
+      "audio": "audio/news_20270102_03.mp3"
+    },
+    {
+      "text": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "translation": "“我们每走一步都是胜利”：瑞士致命滑雪胜地火灾一周年",
+      "audio": "audio/news_20270102_04.mp3"
+    }
+  ]
+}
